@@ -15,6 +15,11 @@ my laptop has a hdmi port so the screen directly connects there and the pcb hand
 ![alt text](image-2.png)
 ![alt text](image-3.png)
 
+# assembly instructions
+
+
+Attach the upper monitor cradle at P_MP and the kicksdtand leg at P_KH to the main spline plate using M4 × 16 mm socket head cap screws, PTFE/flat washers, and nyloc nuts, then connect the locking brace between P_BP using M4 × 25 mm SHCS and 12 mm spacers and P_BA using M4 × 30 mm SHCS + 16 mm spacers. Mount the PCB onto the rear center of upper monitor cradle with four M2 × 5 mm standoffs and M2 screws, aligned to clear the kickstand leg cutout when folded, and seat the MNN M156F01 monitor onto the bottom support lips with thin double-sided adhesive strips. Finally, stick the ~3.6–4.0 mm rubber foot strip under the bottom return flange of Kickstand_Leg and attach the flat front face of Main_Spine_Plate to the back of the laptop lid using removable 3M Dual Lock or hook-and-loop strips.
+
 # bom
 
 | Item Number | Total Cost | Link |
